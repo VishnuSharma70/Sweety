@@ -3,6 +3,8 @@ import { dateError } from "../shared.js";
 const iso = (d) => d.toISOString().slice(0, 10);
 export function range(period, date) {
   const first = date.slice(0, 8) + "01";
+  if (period === "week")
+    return [iso(new Date(Date.parse(date) - 6 * 86400000)), date];
   if (period === "daily") return [date, date];
   if (period === "mtd") return [first, date];
   if (period === "monthly") {
