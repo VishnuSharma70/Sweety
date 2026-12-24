@@ -1,1 +1,28 @@
-{"name":"sweety","type":"module","private":true,"scripts":{"start":"node server/index.js","dev":"vite","build":"vite build","seed":"node server/seed.js","test":"node --test tests/api.test.js && vitest run client"},"dependencies":{"bcryptjs":"^3.0.3","dotenv":"^18.0.10","express":"^5.3.0","lucide-react":"^0.468.0","pg":"^8.23.1","react":"^19.3.1","react-dom":"^19.3.1","vite":"^7.3.8"}}
+{
+  "name": "sweety",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "vite",
+    "build": "vite build",
+    "seed": "node server/seed.js",
+    "test": "node --test tests/api.test.js && vitest run client"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "lucide-react": "^0.468.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^7.3.8"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "jsdom": "^26.1.0",
+    "supertest": "^7.3.2",
+    "vitest": "^3.2.7"
+  }
+}
