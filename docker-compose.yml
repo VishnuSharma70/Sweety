@@ -1,0 +1,26 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: sweety
+      POSTGRES_PASSWORD: local_demo_only
+      POSTGRES_DB: sweety
+    volumes:
+      - sweety_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sweety -d sweety"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      PORT: 3000
+      DATABASE_URL: postgresql://sweety:local_demo_only@db:5432/sweety
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  sweety_data:
