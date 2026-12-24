@@ -1,3 +1,4 @@
+import { report } from "./reports.js";
 import { readings } from "./readings.js";
 import express from "express";
 import { auth, requireUser } from "./auth.js";
@@ -15,6 +16,7 @@ app.use(
 app.use("/api/auth", auth);
 app.use("/api", requireUser);
 app.use("/api/readings", readings);
+app.get("/api/reports/:period", report);
 app.use("/api", (req, res) =>
   res.status(404).json({ error: "Unknown endpoint." }),
 );

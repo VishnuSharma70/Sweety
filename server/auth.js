@@ -16,12 +16,10 @@ auth.post(["/register", "/login"], async (req, res) => {
     password.length < 8 ||
     Buffer.byteLength(password) > 72
   )
-    return res
-      .status(400)
-      .json({
-        error:
-          "Use at least 8 characters and at most 72 bytes for your password.",
-      });
+    return res.status(400).json({
+      error:
+        "Use at least 8 characters and at most 72 bytes for your password.",
+    });
   let user;
   if (register) {
     if (!clean(name) || clean(name).length > 70)

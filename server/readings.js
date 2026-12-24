@@ -67,12 +67,10 @@ async function save(req, res) {
   } catch (err) {
     // The unique constraint also handles two simultaneous saves.
     if (err.code === "23505")
-      return res
-        .status(409)
-        .json({
-          error:
-            "You already have a reading for " + slots[slot] + " on this date.",
-        });
+      return res.status(409).json({
+        error:
+          "You already have a reading for " + slots[slot] + " on this date.",
+      });
     throw err;
   }
 }
