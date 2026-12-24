@@ -7,9 +7,10 @@
     "dev": "vite",
     "build": "vite build",
     "seed": "node server/seed.js",
-    "test": "node --test tests/api.test.js && vitest run client"
+    "test": "node --test tests/api.test.js && vitest run"
   },
   "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
     "bcryptjs": "^3.0.3",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
