@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 190" fill="none">
+<defs>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".37" stop-color="white"/></linearGradient>
+<mask id="m"><rect width="660" height="190" fill="url(#fade)"/></mask>
+<g id="pine"><path d="M0 0l-9 23h4l-9 20h6l-11 21h38L8 43h6L5 23h4Z"/><path stroke="currentColor" stroke-width="3" d="M0 42v31"/></g>
+<g id="bird" stroke="#327f77" stroke-width="2" stroke-linecap="round"><path d="M0 0q8 0 11 6Q13 0 22-2"/></g>
+</defs>
+<g mask="url(#m)">
+<circle cx="401" cy="81" r="69" fill="#fffad7" opacity=".42"/><circle cx="401" cy="81" r="45" fill="#ffda8e"/>
+<path fill="white" opacity=".73" d="M156 64q1-9 21-10c5-24 40-25 48-5q19-3 24 15M469 34q4-8 17-7c6-18 31-16 35-1q13-1 18 8"/>
+<use href="#bird" transform="translate(292 44) scale(.8)"/><use href="#bird" transform="translate(325 29) scale(.6)"/><use href="#bird" transform="translate(330 59) scale(.5)"/>
+<path fill="#abdcd1" d="M0 114Q150 35 314 106T660 59V190H0"/>
+<path fill="#91cfc2" d="M89 190Q302 107 408 89T660 63V190"/>
+<path fill="#60b5a6" d="M0 162Q148 76 244 102T460 135T660 79V190H0"/>
+<path fill="#379b91" d="M225 190Q332 127 444 120T660 92V190"/>
+<path fill="#fff4ca" d="M397 113Q471 116 395 129T428 157T443 190H304Q401 174 364 166Q288 136 389 125Q452 118 397 113"/>
+<g fill="#217f73" color="#217f73"><use href="#pine" transform="translate(547 58) scale(1.3)"/><use href="#pine" transform="translate(517 87) scale(.86)"/><use href="#pine" transform="translate(609 44) scale(1.6)"/><use href="#pine" transform="translate(213 104) scale(.7)"/><use href="#pine" transform="translate(239 85) scale(1.1)"/></g>
+<path fill="#1b8379" d="M0 153Q217 99 355 190H0M405 190Q536 94 660 105V190"/>
+<g fill="#106c64" color="#106c64"><use href="#pine" transform="translate(585 64) scale(1.7)"/><use href="#pine" transform="translate(646 13) scale(2.4)"/><use href="#pine" transform="translate(493 119) scale(.9)"/><use href="#pine" transform="translate(270 117) scale(.9)"/></g>
+<path fill="#106c64" d="M460 190Q560 129 660 140V190"/>
+</g></svg>

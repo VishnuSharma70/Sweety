@@ -13,7 +13,7 @@ import { today, slots, dateError } from "../shared";
 import { api } from "./api";
 import { Logo, Auth, Modal } from "./Forms";
 import { Stats, Slots, Chart, Table, format } from "./Reports";
-import "@fontsource-variable/manrope/latin.css";
+import "@fontsource-variable/manrope/index.css";
 import "./styles.css";
 
 function App() {
