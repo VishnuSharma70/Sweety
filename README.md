@@ -2,6 +2,8 @@
 
 A React diary with an Express API and PostgreSQL storage. Each signed-in user has four daily slots. The dashboard combines a seven-day trend with the selected day's readings. History supports filtering, editing, deletion and pagination.
 
+Public repository: [github.com/VishnuSharma70/Sweety](https://github.com/VishnuSharma70/Sweety)
+
 ![Dashboard](screenshots/dashboard.png)
 
 ## Quick start with Docker Desktop
@@ -37,7 +39,14 @@ Copy-Item .env.example .env
 npm ci
 ~~~
 
-On macOS or Linux use `cp .env.example .env` instead. Edit DATABASE_URL in .env to match your database username, password, host, port and database name. URL-encode special characters in the password. PORT defaults to 3000. Keep .env private. The database user must be able to create tables. Both startup and seed apply server/schema.sql automatically.
+On macOS or Linux use `cp .env.example .env` instead. `.env.example` lists every variable needed for a local run:
+
+| Variable | Purpose | Example value |
+| --- | --- | --- |
+| `DATABASE_URL` | PostgreSQL connection string | `postgresql://postgres:postgres@localhost:5432/sweety` |
+| `PORT` | Port used by the Express server | `3000` |
+
+Update DATABASE_URL to match your database username, password, host, port and database name. URL-encode special characters in the password. Keep `.env` private; the example values are for local development only, not production credentials. The database user must be able to create tables. Both startup and seed apply server/schema.sql automatically.
 
 ~~~sh
 npm run seed
@@ -45,7 +54,7 @@ npm run build
 npm start
 ~~~
 
-Open http://localhost:3000. For development leave the API running and run `npm run dev` in a second terminal. Open the Vite URL it prints. Vite proxies /api to Express. Restart Express after server edits. Rebuild to serve client edits on port 3000.
+Open http://localhost:3000. `npm start` runs the Express server and serves the built React client. For development, run `npm start` in one terminal and `npm run dev` in a second terminal. Open the Vite URL it prints; Vite proxies `/api` requests to Express. Restart Express after server edits. Rebuild with `npm run build` to serve client edits on port 3000.
 
 ## Tests
 
