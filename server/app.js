@@ -1,3 +1,4 @@
+import { readings } from "./readings.js";
 import express from "express";
 import { auth, requireUser } from "./auth.js";
 export const app = express();
@@ -13,6 +14,7 @@ app.use(
 );
 app.use("/api/auth", auth);
 app.use("/api", requireUser);
+app.use("/api/readings", readings);
 app.use("/api", (req, res) =>
   res.status(404).json({ error: "Unknown endpoint." }),
 );
