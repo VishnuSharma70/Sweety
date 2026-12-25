@@ -8,7 +8,7 @@ Public repository: [github.com/VishnuSharma70/Sweety](https://github.com/VishnuS
 
 ## Screen recording
 
-[▶ Watch the running project](recordings/sweety-screen-recording.mp4)
+[▶ Watch the running project on Google Drive](https://drive.google.com/file/d/1rp9Jrb4wIcjsTCv9lO7RGEiLh2qg3xmo/view?usp=sharing)
 
 ## Quick start with Docker Desktop
 
