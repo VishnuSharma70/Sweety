@@ -6,6 +6,12 @@ Public repository: [github.com/VishnuSharma70/Sweety](https://github.com/VishnuS
 
 ![Dashboard](screenshots/dashboard.png)
 
+## Screen recording
+
+<video src="./recordings/sweety-screen-recording.mp4" controls="controls" width="100%">
+  [Download the running project screen recording](recordings/sweety-screen-recording.mp4)
+</video>
+
 ## Quick start with Docker Desktop
 
 Run these commands in the extracted project folder with Docker Desktop running. The app waits for PostgreSQL and creates the tables automatically.
